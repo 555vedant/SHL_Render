@@ -6,7 +6,7 @@ app = FastAPI()
 
 class Query(BaseModel):
     query: str
-    useLLM: bool = False
+    useLLM: bool = True
 
 @app.get("/health")
 def health():
